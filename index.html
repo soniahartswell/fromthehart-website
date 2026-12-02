@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WWTH6478"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sonia Hartswell is a Canadian fitness and lifestyle creator. Explore From the Hart and get in touch about campaigns, media and creative partnerships.">
+  <meta name="theme-color" content="#0d0b0b">
+  <title>Sonia Hartswell | From the Hart</title>
+  <link rel="icon" href="assets/heart.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/open-sans-condensed-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="page-width header-layout">
+      <a class="wordmark" href="#home">
+        <img src="assets/sonia-stacked-heart-logo.webp" alt="Sonia Hartswell" width="384" height="237">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-navigation">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="site-navigation" aria-label="Main navigation">
+        <a class="tiktok-link" href="https://www.tiktok.com/@fromthehartswell" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+            <path d="M12.53 0h3.9a6.07 6.07 0 0 0 1.75 4.17 7.16 7.16 0 0 0 4.24 1.79V10a10.27 10.27 0 0 1-5.82-1.89l-.02 8.75a7.72 7.72 0 0 1-1.35 3.94 7.45 7.45 0 0 1-5.91 3.2A7.58 7.58 0 0 1 1.6 17.26a7.55 7.55 0 0 1 8.69-7.67l-.04 4.44c-.99-.32-2.15-.23-3.02.37a3.53 3.53 0 0 0-1.5 3.36 3.35 3.35 0 0 0 6.68.2c.1-1.8.06-3.58.07-5.37L12.53 0Z"/>
+          </svg>
+        </a>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero-photo">
+        <source media="(max-width: 47.5rem)" srcset="assets/sonia-training-mobile.webp" width="790" height="900">
+        <img src="assets/sonia-training.webp" width="1536" height="1024" alt="Sonia in black training wear beside a squat rack" fetchpriority="high">
+      </picture>
+      <div class="page-width hero-layout">
+        <div class="hero-copy">
+          <p class="eyebrow">From the Hart</p>
+          <h1 id="hero-title"><span>Strong</span> <span>Looks Good.</span></h1>
+          <p class="hero-role">Fitness &amp; lifestyle creator<br>Based in Canada</p>
+          <a class="button hero-button" href="#contact">Partner with Sonia</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about" tabindex="-1" aria-labelledby="about-title">
+      <div class="page-width about-layout">
+        <div class="about-photo">
+          <img src="assets/sonia-portrait.webp" width="1200" height="800" alt="Sonia in a crimson training top" loading="lazy" decoding="async">
+        </div>
+        <div class="about-copy">
+          <h2 id="about-title">Hart of the Matter</h2>
+          <p>From the Hart grew out of my love of lifting. I share the training habits and personal style that make the gym a place to build confidence.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" tabindex="-1" aria-labelledby="contact-title">
+      <div class="page-width contact-layout">
+        <div class="contact-copy">
+          <h2 id="contact-title">Cross My Hart</h2>
+          <p>Have a campaign, media request or creative project in mind? Tell me a little about it.</p>
+          <a class="email-link" href="mailto:hello@soniahartswell.com">
+            <svg width="24" height="20" viewBox="0 0 24 20" fill="none" aria-hidden="true" focusable="false">
+              <rect x="1" y="2" width="22" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/>
+              <path d="m2.4 4 8.4 6.65a2 2 0 0 0 2.4 0L21.6 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            hello@soniahartswell.com
+          </a>
+        </div>
+
+        <form class="contact-form" action="mailto:hello@soniahartswell.com" method="post" enctype="text/plain" aria-describedby="form-help">
+          <div class="form-field">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Your name" maxlength="80" pattern=".*\S.*" required>
+          </div>
+          <div class="form-field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
+          </div>
+          <div class="form-field form-wide">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="3" placeholder="Tell me about your project" maxlength="1000" required></textarea>
+          </div>
+          <button class="button form-wide" type="submit">Open email draft</button>
+          <p class="form-note form-wide" id="form-help">Opens a draft in your email app for you to review and send.</p>
+          <p class="form-status form-wide" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-layout">
+      <small>&copy; 2026 Sonia Hartswell</small>
+    </div>
+  </footer>
+</body>
+</html>
